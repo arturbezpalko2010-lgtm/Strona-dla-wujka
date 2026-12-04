@@ -1,0 +1,39 @@
+Część 8 – Magazyn i rezerwacje
+Przechodzimy do ósmego etapu.
+
+Zaimplementuj kompletny system zarządzania stanami magazynowymi.
+
+### Wymagania
+
+System musi obsługiwać produkty na sztuki i kilogramy.
+
+Musi:
+- Aktualizować stany magazynowe.
+- Kontrolować dostępność.
+- Rezerwować produkty dla nowych zamówień.
+- Zwalniać rezerwacje po określonym czasie.
+- Zapobiegać zamówieniom większym niż dostępny stan.
+- Zapobiegać ujemnym stanom magazynowym.
+- Zabezpieczać przed równoczesnym zakupem ostatnich produktów.
+
+### Historia magazynowa
+
+Zapisuj:
+- Produkt.
+- Poprzedni stan.
+- Nowy stan.
+- Rodzaj zmiany.
+- Datę zmiany.
+- Przyczynę zmiany.
+
+### Panel administratora
+
+Administrator musi mieć możliwość ręcznej korekty stanów magazynowych.
+
+Przygotuj system powiadomień o niskim stanie magazynowym.
+
+Zastosuj transakcje SQL i odpowiednie blokowanie rekordów.
+
+Dokładnie określ moment rezerwacji, zwolnienia rezerwacji i ostatecznego odjęcia produktów.
+
+Przetestuj sytuacje, w których kilku klientów próbuje jednocześnie kupić ostatnie sztuki produktu.

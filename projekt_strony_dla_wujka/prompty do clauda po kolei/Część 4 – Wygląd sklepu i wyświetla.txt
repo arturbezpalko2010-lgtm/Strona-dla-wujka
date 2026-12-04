@@ -1,0 +1,50 @@
+Część 4 – Wygląd sklepu i wyświetlanie produktów
+Przechodzimy do czwartego etapu.
+
+Przygotuj frontend sklepu internetowego zgodnie z zaakceptowanym projektem wizualnym.
+
+Wykorzystaj wcześniej przygotowaną strukturę katalogów i bazę danych.
+
+### Strona główna
+
+Stwórz:
+- Nagłówek.
+- Logo lub miejsce na logo.
+- Menu nawigacyjne.
+- Wyszukiwarkę.
+- Sekcję główną.
+- Sekcję kategorii.
+- Sekcję produktów.
+- Stopkę.
+
+### Wyświetlanie produktów
+
+Produkty pobieraj bezpośrednio z bazy danych.
+
+Każda karta produktu musi zawierać:
+- Zdjęcie.
+- Nazwę.
+- Opis.
+- Cenę.
+- Jednostkę sprzedaży.
+- Stan magazynowy.
+- Przycisk dodania do koszyka.
+
+Dla produktów niedostępnych zablokuj możliwość zakupu.
+
+Jeżeli zostało maksymalnie 5 sztuk lub 5 kg, wyświetl komunikat „Ostatnie sztuki” lub „Ostatnie kilogramy”.
+
+### Dodatkowe wymagania
+
+Zadbaj o:
+- Responsywność.
+- Szybkie ładowanie.
+- Czytelny układ.
+- Poprawne wyświetlanie zdjęć.
+- Wygodną obsługę na telefonach.
+
+Oddziel CSS i JavaScript od plików PHP.
+
+Nie twórz atrap produktów zapisanych na stałe w kodzie. Dane mają pochodzić z bazy.
+
+Przygotuj kompletne pliki i sprawdź ich współpracę z bazą danych.

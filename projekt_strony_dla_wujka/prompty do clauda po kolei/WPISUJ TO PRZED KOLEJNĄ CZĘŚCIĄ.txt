@@ -1,0 +1,19 @@
+Zanim przejdziemy do następnego etapu, sprawdź dokładnie wszystkie pliki i funkcjonalności, które przygotowałeś w obecnym etapie.
+
+Zweryfikuj, czy:
+1. Wszystkie wymagane pliki zostały utworzone.
+2. Kod jest kompletny.
+3. Nie ma brakujących funkcji.
+4. Wszystkie połączenia między plikami są poprawne.
+5. Rozwiązanie jest zgodne z wcześniej zaakceptowaną architekturą.
+6. Nie wprowadziłeś zmian, które mogą zepsuć poprzednie etapy.
+
+Jeżeli znajdziesz błędy, najpierw je popraw.
+
+Nie przechodź do kolejnego etapu, dopóki obecny nie będzie gotowy.
+
+Na końcu przedstaw listę utworzonych plików i krótkie wyjaśnienie ich działania.
+
+
+
+Moja najważniejsza rada: jeśli korzystasz z Claude AI, pracuj w jednej rozmowie i najlepiej w środowisku, które pozwala mu tworzyć oraz edytować pliki projektu. Przy tak dużym sklepie jest to znacznie wygodniejsze niż ręczne kopiowanie setek fragmentów kodu z odpowiedzi. Jeśli Claude zgubi kontekst albo zabraknie mu miejsca w rozmowie, poproś go o przygotowanie raportu stanu projektu i przenieś go do nowej rozmowy.

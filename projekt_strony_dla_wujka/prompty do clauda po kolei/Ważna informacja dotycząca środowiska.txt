@@ -1,0 +1,26 @@
+Ważna informacja dotycząca środowiska programistycznego:
+
+Cały projekt sklepu będziemy tworzyć lokalnie na komputerze z systemem Windows, wykorzystując XAMPP.
+
+Nasza konfiguracja:
+- XAMPP jako lokalny serwer.
+- Apache jako serwer HTTP.
+- PHP 8.4.
+- MariaDB jako baza danych.
+- phpMyAdmin do zarządzania bazą danych.
+- Visual Studio Code jako edytor kodu.
+
+Główny katalog projektu:
+C:\xampp\htdocs\sklep
+
+Lokalny adres strony:
+http://localhost/sklep
+
+Adres phpMyAdmin:
+http://localhost/phpmyadmin
+
+Dostosuj wszystkie ścieżki, konfigurację PHP, połączenie z bazą danych i instrukcje uruchamiania projektu do powyższego środowiska.
+
+Nie korzystaj z Laragona ani ścieżek charakterystycznych dla Laragona.
+
+Projekt ma być przygotowany tak, aby można go było później przenieść z XAMPP na standardowy hosting obsługujący PHP i MariaDB.

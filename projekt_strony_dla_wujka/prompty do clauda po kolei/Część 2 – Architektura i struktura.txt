@@ -1,0 +1,45 @@
+Część 2 – Architektura i struktura projektu
+Przechodzimy do drugiego etapu tworzenia sklepu internetowego.
+
+Na podstawie zaakceptowanego projektu wizualnego przygotuj kompletną architekturę techniczną sklepu.
+
+### Technologie
+- HTML
+- CSS
+- PHP
+- JavaScript
+- MySQL lub MariaDB
+
+### Twoje zadanie
+
+1. Zaprojektuj strukturę wszystkich katalogów i plików.
+2. Określ, za co będzie odpowiadał każdy plik.
+3. Zaplanuj sposób komunikacji pomiędzy HTML, CSS, JavaScript, PHP i bazą danych.
+4. Zaprojektuj strukturę backendu.
+5. Zaplanuj sposób obsługi produktów, koszyka, zamówień i magazynu.
+6. Zaplanuj integrację InPost i DPD.
+7. Zaplanuj generowanie wiadomości WhatsApp i e-mail.
+8. Zaprojektuj pełny panel administratora.
+9. Zaplanuj zabezpieczenia projektu.
+10. Określ, jakie zewnętrzne konta, klucze API i dane będą potrzebne do uruchomienia sklepu.
+
+Przygotuj logiczną i czytelną strukturę katalogów.
+
+Nie umieszczaj całego kodu w jednym pliku.
+
+HTML, CSS i JavaScript muszą być rozdzielone.
+
+PHP podziel według funkcjonalności.
+
+Zadbaj o to, aby projekt można było łatwo rozwijać w przyszłości.
+
+Przedstaw mi:
+- Strukturę katalogów.
+- Opis najważniejszych plików.
+- Schemat działania sklepu.
+- Schemat komunikacji z bazą danych.
+- Listę wymaganych integracji.
+
+Na tym etapie nie generuj jeszcze wszystkich plików.
+
+Po przedstawieniu architektury poczekaj na moją akceptację.

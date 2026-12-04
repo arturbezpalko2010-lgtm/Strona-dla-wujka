@@ -1,0 +1,68 @@
+Część 3 – Baza danych i połączenie PHP
+Przechodzimy do trzeciego etapu.
+
+Na podstawie zaakceptowanej architektury przygotuj bazę danych sklepu oraz połączenie jej z PHP.
+
+Wykorzystaj MySQL lub MariaDB.
+
+### Baza danych musi obsługiwać:
+
+1. Produkty.
+2. Kategorie.
+3. Zdjęcia produktów.
+4. Jednostki sprzedaży.
+5. Stany magazynowe.
+6. Dane klientów.
+7. Zamówienia.
+8. Pozycje zamówień.
+9. Rezerwacje produktów.
+10. Punkty odbioru InPost i DPD.
+11. Ustawienia sklepu.
+12. Historię zmian magazynowych.
+13. Konta administratorów.
+
+### Produkty
+
+Obsługuj produkty sprzedawane:
+- Na sztuki.
+- Na kilogramy.
+
+Dla kilogramów uwzględnij wartości dziesiętne, np. 0,25 kg, 0,5 kg i 0,75 kg.
+
+Zadbaj o dokładność obliczeń cenowych.
+
+### Zamówienia
+
+Każde zamówienie musi posiadać:
+- Unikalny numer.
+- Dane klienta.
+- Listę produktów.
+- Ilości i jednostki.
+- Ceny z momentu składania zamówienia.
+- Koszt dostawy.
+- Całkowitą wartość.
+- Wybrany sposób dostawy.
+- Wybrany punkt odbioru.
+- Status zamówienia.
+- Datę utworzenia.
+
+### Bezpieczeństwo i poprawność
+
+Wykorzystaj PDO i zapytania przygotowane.
+
+Zadbaj o klucze obce, indeksy, odpowiednie typy danych oraz transakcje SQL.
+
+Przygotuj:
+- Plik schema.sql.
+- Plik seed.sql z przykładowymi danymi.
+- Plik połączenia z bazą danych.
+- Plik konfiguracyjny.
+- Instrukcję importowania bazy.
+
+Nie zapisuj haseł i kluczy API bezpośrednio w publicznych plikach.
+
+Wszystkie pliki muszą być zgodne z wcześniej przygotowaną architekturą.
+
+Przygotuj kompletny kod, bez pomijania fragmentów.
+
+Po zakończeniu sprawdź, czy połączenie PHP z bazą danych działa poprawnie.

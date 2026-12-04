@@ -1,0 +1,53 @@
+Część 7 – Zamówienia WhatsApp i e-mail
+Przechodzimy do siódmego etapu.
+
+Zaimplementuj kompletny system składania zamówień przez WhatsApp lub e-mail.
+
+### Formularz klienta
+
+Wymagaj:
+- Imienia.
+- Nazwiska.
+- Numeru telefonu.
+- Adresu e-mail.
+- Kodu pocztowego.
+- Wybranego punktu odbioru.
+
+### Koszty dostawy
+
+- Standardowa dostawa: 25 zł.
+- Dostawa za pobraniem: 35 zł.
+
+Koszty muszą być widoczne w koszyku i podsumowaniu.
+
+### WhatsApp
+
+Po kliknięciu odpowiedniego przycisku przygotuj kompletną wiadomość z:
+- Numerem zamówienia.
+- Danymi klienta.
+- Produktami.
+- Ilościami.
+- Cenami.
+- Punktem odbioru.
+- Kosztem dostawy.
+- Kwotą końcową.
+
+Otwórz WhatsApp z uzupełnioną wiadomością.
+
+Klient sam wysyła wiadomość.
+
+### E-mail
+
+Przygotuj analogiczną wiadomość i otwórz program pocztowy klienta z uzupełnionym tematem, odbiorcą i treścią.
+
+### Ważne
+
+Zamówienie musi być zapisane w bazie przed otwarciem aplikacji.
+
+Nadaj mu unikalny numer i status „Oczekuje na potwierdzenie”.
+
+Nie oznaczaj zamówienia jako wysłanego tylko dlatego, że otworzyła się aplikacja.
+
+Przygotuj również możliwość ponownego wygenerowania wiadomości w panelu administratora.
+
+Zadbaj o bezpieczeństwo i poprawność wszystkich przekazywanych danych.

@@ -1,0 +1,68 @@
+Część 9 – Panel administratora
+Przechodzimy do dziewiątego etapu.
+
+Stwórz kompletny, zabezpieczony panel administratora.
+
+Panel ma być prosty w obsłudze i dostępny wyłącznie po zalogowaniu.
+
+### Dashboard
+
+Wyświetl:
+- Wszystkie zamówienia.
+- Nowe zamówienia.
+- Zamówienia oczekujące.
+- Zamówienia zrealizowane.
+- Liczbę dostępnych produktów.
+- Produkty niedostępne.
+- Produkty z niskim stanem magazynowym.
+
+### Zarządzanie produktami
+
+Administrator musi móc:
+- Dodawać produkty.
+- Edytować produkty.
+- Usuwać produkty.
+- Zmieniać ceny.
+- Zmieniać opisy.
+- Dodawać zdjęcia.
+- Ustawiać jednostki sprzedaży.
+- Zmieniać stany magazynowe.
+- Przypisywać kategorie.
+- Ukrywać produkty.
+
+### Zarządzanie zamówieniami
+
+Administrator musi móc:
+- Przeglądać zamówienia.
+- Otwierać szczegóły.
+- Sprawdzać dane klientów.
+- Sprawdzać produkty i ilości.
+- Sprawdzać wybrany punkt odbioru.
+- Zmieniać statusy.
+- Anulować zamówienia.
+- Ponownie przygotowywać wiadomości WhatsApp i e-mail.
+- Przeglądać historię zamówień.
+
+### Ustawienia sklepu
+
+Umożliwiaj zmianę:
+- Numeru WhatsApp.
+- Adresu e-mail.
+- Kosztów dostawy.
+- Czasu rezerwacji produktów.
+- Danych sklepu.
+
+### Bezpieczeństwo
+
+Zadbaj o:
+- Haszowanie haseł.
+- Bezpieczne logowanie.
+- Sesje administratora.
+- Ochronę CSRF.
+- Ochronę przed SQL Injection.
+- Ochronę przed XSS.
+- Odpowiednie uprawnienia.
+
+Dodawanie produktów ma być możliwe przez wygodny formularz bez konieczności edytowania kodu lub bazy danych ręcznie.
+
+Przygotuj kompletny panel administratora i sprawdź wszystkie jego funkcje.

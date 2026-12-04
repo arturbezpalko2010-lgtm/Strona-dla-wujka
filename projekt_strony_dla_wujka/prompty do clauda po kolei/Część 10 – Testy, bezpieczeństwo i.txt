@@ -1,0 +1,95 @@
+Część 10 – Testy, bezpieczeństwo i uruchomienie
+Przechodzimy do ostatniego etapu projektu.
+
+Przeprowadź kompleksowy audyt i testy całego sklepu internetowego.
+
+Nie chcę, abyś ograniczył się do sprawdzenia wyglądu strony.
+
+### 1. Testy funkcjonalne
+
+Sprawdź:
+- Połączenie z bazą danych.
+- Pobieranie produktów.
+- Wyszukiwarkę.
+- Kategorie.
+- Koszyk.
+- Produkty na sztuki.
+- Produkty na kilogramy.
+- Obliczanie cen.
+- Koszty dostawy.
+- Wybór InPost.
+- Wybór DPD.
+- Generowanie wiadomości WhatsApp.
+- Generowanie wiadomości e-mail.
+- Tworzenie zamówień.
+- Rezerwowanie produktów.
+- Aktualizację magazynu.
+- Anulowanie zamówień.
+- Panel administratora.
+
+### 2. Testy bezpieczeństwa
+
+Sprawdź:
+- Logowanie administratora.
+- Uprawnienia.
+- Walidację formularzy.
+- Ochronę bazy danych.
+- Ochronę plików.
+- Bezpieczeństwo zdjęć.
+- Ochronę danych klientów.
+- Możliwość manipulowania cenami i ilościami po stronie przeglądarki.
+
+### 3. Testy mobilne
+
+Sprawdź działanie strony na telefonach i tabletach.
+
+### 4. Instrukcja uruchomienia
+
+Przygotuj kompletną instrukcję krok po kroku:
+- Instalacja wymaganych programów.
+- Uruchomienie PHP.
+- Konfiguracja MySQL.
+- Import bazy danych.
+- Konfiguracja projektu.
+- Uruchomienie lokalne.
+- Konfiguracja hostingu.
+- Podłączenie domeny.
+- Konfiguracja SSL.
+- Konfiguracja InPost.
+- Konfiguracja DPD.
+- Konfiguracja WhatsApp.
+- Konfiguracja e-mail.
+
+### 5. Dokumentacja
+
+Przygotuj instrukcję:
+- Dodawania produktów.
+- Edytowania cen.
+- Zmiany zdjęć.
+- Zarządzania magazynem.
+- Obsługi zamówień.
+- Zarządzania kategoriami.
+- Korzystania z panelu administratora.
+- Tworzenia kopii zapasowych.
+
+### 6. Końcowa kontrola
+
+Sprawdź, czy wszystkie pliki istnieją i współpracują ze sobą.
+
+Nie zostawiaj:
+- Niedziałających przycisków.
+- Pustych funkcji.
+- Niepodłączonych formularzy.
+- Niedokończonych integracji.
+- Przykładowych danych udających prawdziwe dane.
+
+Jeżeli jakiejś funkcji nie można przetestować bez zewnętrznych kluczy API lub kont, wyraźnie to zaznacz.
+
+Na końcu przygotuj raport:
+- Co zostało wykonane.
+- Co zostało przetestowane.
+- Co działa prawidłowo.
+- Co wymaga dodatkowej konfiguracji.
+- Jakie są ewentualne ograniczenia.
+
+Moim celem jest otrzymanie kompletnego sklepu gotowego do dalszej konfiguracji i uruchomienia na prawdziwym hostingu.

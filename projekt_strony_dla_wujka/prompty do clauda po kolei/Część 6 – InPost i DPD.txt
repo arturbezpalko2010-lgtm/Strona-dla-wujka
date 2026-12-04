@@ -1,0 +1,38 @@
+Część 6 – InPost i DPD
+Przechodzimy do szóstego etapu.
+
+Zaimplementuj wybór konkretnego punktu odbioru InPost lub DPD podczas składania zamówienia.
+
+### InPost
+
+Klient musi mieć możliwość:
+- Wyświetlenia mapy punktów.
+- Wyszukiwania punktów.
+- Wybrania konkretnego paczkomatu.
+- Zapisania wybranego punktu w zamówieniu.
+
+### DPD
+
+Zaimplementuj analogiczne funkcje dla punktów odbioru DPD.
+
+### Wymagania
+
+Nie twórz fikcyjnych punktów odbioru.
+
+Korzystaj z oficjalnych narzędzi i API dostawców.
+
+Jeżeli wymagane są konta, klucze API lub uprawnienia, przygotuj instrukcję ich uzyskania.
+
+Zaprojektuj integrację w taki sposób, aby w przyszłości można było zmienić dostawcę lub dodać kolejnego.
+
+Dane wybranego punktu muszą zostać zapisane w zamówieniu.
+
+W panelu administratora muszą być widoczne:
+- Nazwa punktu.
+- Kod punktu.
+- Adres.
+- Dostawca.
+
+Przygotuj pełny kod i instrukcję konfiguracji.
+
+Jeżeli dostęp do rzeczywistego API nie jest jeszcze możliwy, wyraźnie oznacz tryb demonstracyjny.

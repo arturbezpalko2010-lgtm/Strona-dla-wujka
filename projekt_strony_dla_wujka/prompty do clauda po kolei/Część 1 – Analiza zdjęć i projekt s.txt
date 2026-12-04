@@ -1,0 +1,47 @@
+Część 1 – Analiza zdjęć i projekt sklepu
+Chcę stworzyć kompletny sklep internetowy. Będziemy realizować ten projekt etapami. Twoim zadaniem będzie zaprojektowanie i wykonanie całego sklepu zgodnie z moimi wymaganiami.
+
+Na początek przeanalizuj zdjęcia, które Ci prześlę. Są one inspiracją dotyczącą wyglądu i układu sklepu.
+
+### Technologie
+W projekcie wykorzystamy:
+- HTML
+- CSS
+- PHP
+- JavaScript
+- MySQL lub MariaDB
+
+### Główne założenia
+Sklep będzie sprzedawał produkty zarówno na sztuki, jak i na kilogramy.
+
+Będzie posiadał:
+- Stronę główną.
+- Kategorie produktów.
+- Wyszukiwarkę.
+- Karty produktów ze zdjęciami i opisami.
+- Koszyk zakupowy.
+- Formularz składania zamówień.
+- Wybór paczkomatu InPost lub punktu DPD.
+- Możliwość przygotowania zamówienia przez WhatsApp lub e-mail.
+- System magazynowy.
+- Pełny panel administratora.
+
+Sklep musi być nowoczesny, estetyczny i w pełni responsywny.
+
+### Twoje zadanie na tym etapie
+
+1. Przeanalizuj wszystkie dostarczone zdjęcia.
+2. Określ kolorystykę, układ strony, typografię i styl graficzny.
+3. Zaproponuj wygląd strony głównej.
+4. Zaproponuj wygląd kart produktów.
+5. Zaproponuj wygląd koszyka i formularza zamówienia.
+6. Zaproponuj wygląd panelu administratora.
+7. Opisz, jak będzie wyglądała wersja mobilna.
+
+Nie twórz jeszcze całego kodu sklepu.
+
+Najpierw chcę zaakceptować wygląd i koncepcję projektu.
+
+Nie wymyślaj dodatkowych funkcji zmieniających moje założenia. Możesz natomiast proponować ulepszenia.
+
+Po zakończeniu analizy przedstaw mi kompletną koncepcję wizualną i poczekaj na moją akceptację.

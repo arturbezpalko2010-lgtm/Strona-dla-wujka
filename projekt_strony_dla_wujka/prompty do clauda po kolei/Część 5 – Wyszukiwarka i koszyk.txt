@@ -1,0 +1,47 @@
+Część 5 – Wyszukiwarka i koszyk
+Przechodzimy do piątego etapu.
+
+Zaimplementuj funkcjonalną wyszukiwarkę i kompletny koszyk zakupowy.
+
+### Wyszukiwarka
+
+Powinna umożliwiać:
+- Wyszukiwanie po nazwie produktu.
+- Wyszukiwanie po fragmentach nazwy.
+- Przeglądanie kategorii.
+- Szybkie wyświetlanie wyników.
+
+### Koszyk
+
+Klient musi mieć możliwość:
+- Dodawania produktów.
+- Usuwania produktów.
+- Zmiany ilości.
+- Zmiany wagi.
+- Sprawdzania cen.
+- Sprawdzania wartości poszczególnych pozycji.
+- Sprawdzania całkowitej wartości produktów.
+
+### Produkty na sztuki
+
+Klient wybiera liczbę sztuk, a system automatycznie oblicza cenę.
+
+### Produkty na kilogramy
+
+Klient może wybrać wagę, np.:
+- 0,25 kg.
+- 0,5 kg.
+- 0,75 kg.
+- 1 kg.
+
+System musi automatycznie przeliczać cenę na podstawie ceny za kilogram.
+
+### Ważne
+
+Nie pozwalaj na zamawianie większej ilości produktu, niż jest dostępna.
+
+Walidacja musi odbywać się po stronie PHP, nie tylko JavaScript.
+
+Zadbaj o prawidłowe przechowywanie koszyka oraz kontrolę stanów magazynowych.
+
+Przetestuj wszystkie obliczenia.
